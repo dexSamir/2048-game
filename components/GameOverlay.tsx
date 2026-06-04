@@ -1,4 +1,3 @@
-// filepath: components/GameOverlay.tsx
 import React, { memo } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 

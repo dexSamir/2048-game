@@ -1,4 +1,3 @@
-// filepath: constants/colors.ts
 export const TILE_COLORS: Record<number, { bg: string; text: string }> = {
   0: { bg: '#cdc1b4', text: '#776e65' },
   2: { bg: '#eee4da', text: '#776e65' },

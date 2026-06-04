@@ -1,4 +1,3 @@
-// filepath: hooks/useSwipeGesture.ts
 import { useCallback, useEffect, useMemo } from 'react';
 import { Platform } from 'react-native';
 import { HandlerStateChangeEvent } from 'react-native-gesture-handler';

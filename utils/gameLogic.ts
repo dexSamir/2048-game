@@ -1,4 +1,3 @@
-// filepath: utils/gameLogic.ts
 export type Direction = 'UP' | 'DOWN' | 'LEFT' | 'RIGHT';
 export type Board = number[][];
 

@@ -1,4 +1,3 @@
-// filepath: components/ScoreBoard.tsx
 import React, { memo, useEffect } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import Animated, {

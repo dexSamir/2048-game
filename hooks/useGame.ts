@@ -1,4 +1,3 @@
-// filepath: hooks/useGame.ts
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import {

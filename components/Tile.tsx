@@ -1,4 +1,3 @@
-// filepath: components/Tile.tsx
 import React, { memo, useEffect } from 'react';
 import { StyleSheet, Text } from 'react-native';
 import Animated, {
